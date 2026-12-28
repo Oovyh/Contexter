@@ -1,0 +1,10 @@
+# Windows distribution notices
+
+Contexter source uses the MIT license. Third-party components retain their own terms. See the accompanying licenses directory and the release inventory for the exact shipped files.
+
+- [CPython 3.12.10](https://www.python.org/downloads/release/python-31210/) and its standard library use the Python Software Foundation license and included third-party notices. See licenses/Python.txt in the portable distribution.
+- Qt 6.12.1, PySide6 Essentials and Shiboken6 © The Qt Company and contributors are used under LGPL v3. See licenses/LGPL-3.0-only.txt and licenses/GPL-3.0-only.txt. Shared libraries under _internal can be replaced with compatible modified versions. Modification and reverse engineering for debugging such changes are permitted. Preserve the directory layout.
+- Corresponding upstream sources for Qt 6.12.1 are [Qt Base](https://download.qt.io/archive/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz), [SVG](https://download.qt.io/archive/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz), [image formats](https://download.qt.io/archive/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz), [translations](https://download.qt.io/archive/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz) and [PySide and Shiboken](https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz). See [Qt third-party licenses](https://doc.qt.io/qt-6/licenses-used-in-qt.html) for components supplied with Qt, including image codecs and software rendering.
+- PyInstaller 6.22.3 includes a bootloader exception. See licenses/PyInstaller.txt in the portable package.
+- Microsoft Visual C++ runtime DLLs are Microsoft components distributed with the Windows runtimes. Their terms are separate from MIT.
+- The Apache 2.0 text is included for reference. Build and test dependencies are listed separately in the requirements files. The portable package excludes optional OpenSSL DLLs.
